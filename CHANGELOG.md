@@ -2,6 +2,27 @@
 
 Changelog of rimfrost-adapter-team.
 
+## 0.1.0 (2026-12-16)
+
+### Features
+
+-  call POST /individ/team with Idtyp in body (FKPOC-1612) ([9640a](https://github.com/Forsakringskassan/rimfrost-adapter-team/commit/9640aa0c8fb1075) LisaWedin_Ductus)  
+
+### Bug Fixes
+
+-  address review comments (FKPOC-1612) ([ad41d](https://github.com/Forsakringskassan/rimfrost-adapter-team/commit/ad41dbc7efd27f4) LisaWedin_Ductus)  
+-  **deps**  update dependency se.fk.rimfrost.team:rimfrost-service-team-openapi-jaxrs-spec to v0.2.0 ([a332b](https://github.com/Forsakringskassan/rimfrost-adapter-team/commit/a332ba8ce9997ea) renovate[bot])  
+-  **deps**  update dependency io.quarkus:quarkus-bom to v3.40.2 (#8) ([db9b5](https://github.com/Forsakringskassan/rimfrost-adapter-team/commit/db9b5087a37166a) renovate[bot])  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([074f1](https://github.com/Forsakringskassan/rimfrost-adapter-team/commit/074f12fb611fb4d) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([9e5b2](https://github.com/Forsakringskassan/rimfrost-adapter-team/commit/9e5b2ab283e5719) renovate[bot])  
+### Other changes
+
+
+## rimfrost-1_3 (2026-11-11)
+
 ## 0.0.4 (2026-11-11)
 
 ### Bug Fixes
