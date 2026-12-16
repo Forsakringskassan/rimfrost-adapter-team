@@ -12,6 +12,7 @@ som ett typat Java-API för konsumenter inom Rimfrost.
 ### TEAM-FR-01 — Hämta team för individ
 
 - **TEAM-FR-01.1** Adaptern ska returnera en lista med team för angiven individ när tjänsten svarar med HTTP 200.
+- **TEAM-FR-01.2** Adaptern ska hämta team för en individ med `POST /individ/team` och identiteten i request-bodyn (`{"individ": {"typId": …, "varde": …}}`), så att identiteten inte syns i URL:er och åtkomstloggar. Är `typId` inte ett giltigt UUID kastas ett `TeamException` med `ErrorType.BAD_REQUEST` utan att tjänsten anropas.
 
 ### TEAM-FR-02 — Hämta individer för team
 
@@ -27,3 +28,11 @@ som ett typat Java-API för konsumenter inom Rimfrost.
 ### TEAM-FR-04 — Okända attribut i svar
 
 - **TEAM-FR-04.1** Adaptern ska ignorera eventuella okända attribut som inkluderas med svar från tjänsten.
+
+---
+
+## Enhetliga fältnamn för identitet (Idtyp)
+
+Uppgift `idtyp-namnstandard` (FKPOC-1596). Team-kontraktet ersatte `GET /individ/{idTyp}/{idVarde}/team` med `POST /individ/team` i team-openapi 0.3.0.
+
+- **IDN-FR-07.4** adapter-team ska anropa `POST /individ/team` med team-openapi 0.3.0. `TeamAdapter.getIndividTeam(typId, varde)` behåller sina parametrar, så att anropare bara behöver lyfta versionen. Samma individ ska ge samma team som tidigare. Felmeddelanden använder `typId`/`varde`.
