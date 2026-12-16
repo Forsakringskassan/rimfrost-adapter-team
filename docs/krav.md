@@ -35,4 +35,4 @@ som ett typat Java-API för konsumenter inom Rimfrost.
 
 Uppgift `idtyp-namnstandard` (FKPOC-1596). Team-kontraktet ersatte `GET /individ/{idTyp}/{idVarde}/team` med `POST /individ/team` i team-openapi 0.3.0.
 
-- **IDN-FR-07.4** adapter-team ska anropa `POST /individ/team` med team-openapi 0.3.0. `TeamAdapter.getIndividTeam(typId, varde)` behåller sina parametrar, så att anropare bara behöver lyfta versionen. Samma individ ska ge samma team som tidigare. Felmeddelanden använder `typId`/`varde`.
+- **IDN-FR-07.4** adapter-team ska anropa `POST /individ/team` med team-openapi 0.3.0. `TeamAdapter.getIndividTeam(typId, varde)` behåller sina parametrar, och returtypen `PostIndividTeamResponse` har samma `getTeam()` som tidigare. Anropare behöver lyfta både adapter-team och team-openapi (om de har den som eget beroende) och byta egna WireMock-stubbar från GET-pathen till `POST /individ/team`. Samma individ ska ge samma team som tidigare. Felmeddelanden använder `typId`/`varde`.
