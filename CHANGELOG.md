@@ -2,6 +2,20 @@
 
 Changelog of rimfrost-adapter-team.
 
+## 0.2.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([e991b](https://github.com/Forsakringskassan/rimfrost-adapter-team/commit/e991b9fe58aeaea) Ulf Slunga)  
+
+### Bug Fixes
+
+-  **deps**  update dependency io.quarkus:quarkus-bom to v3.40.2.1 ([75eae](https://github.com/Forsakringskassan/rimfrost-adapter-team/commit/75eaed192e5367f) renovate[bot])  
+-  **deps**  update dependency com.fasterxml.jackson.datatype:jackson-datatype-jsr310 to v2.23.1 ([68191](https://github.com/Forsakringskassan/rimfrost-adapter-team/commit/681915e27d4449f) renovate[bot])  
+
+### Dependency updates
+
+- update dependency org.wiremock:wiremock to v3.13.3 ([00167](https://github.com/Forsakringskassan/rimfrost-adapter-team/commit/001676ebfd007c1) renovate[bot])  
 ## 0.1.0 (2026-12-16)
 
 ### Features
